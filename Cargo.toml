@@ -121,7 +121,7 @@ openssl = "0.10"
 parking_lot = "0.12"
 parse_duration = "2"
 pollster = "0.4"
-quick-xml = "0.38"
+quick-xml = "0.41"
 rand = "0.9"
 regex = "1"
 reqwest = { version = "0.12", default-features = false }
